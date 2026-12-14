@@ -1,0 +1,1 @@
+window.wx_config={};
